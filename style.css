@@ -1,0 +1,76 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    display: flex;
+    position: sticky;
+    top: 0px;
+    justify-content: space-between;
+    padding: 2rem;
+    background-color: gainsboro;
+    z-index: 9999;
+}
+
+#kosar {
+    position: relative;
+    font-size: 2rem;
+}
+
+#kosar #szamlalo {
+    position: absolute;
+    text-align: center;
+    top: -5px;
+    right: -5px;
+    height: 1.55rem;
+    min-width: 1.55rem;
+    background-color: red;
+    border-radius: 1rem;
+    color: white;
+    font-size: 0.75rem;
+    padding: 0.4rem
+}
+
+#kartya {
+    position: relative;
+    background-color: #ccc;
+    border-radius: 1rem;
+    max-width: 30%;
+    padding: 1rem;
+    background-image: url(img/image.png);
+}
+
+#kartya h3 {
+    font-size: 2rem;
+}
+
+#kartya #learazas {
+    position: absolute;
+    top: 5px;
+    right: -10px;
+    background-color: red;
+    color: white;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    transform: rotate(30deg);
+}
+
+.rating {
+    position: relative;
+    display: inline-block
+}
+
+.stars-empty {
+    color: grey;
+}
+
+.stars-filled {
+    color: yellow;
+    position: absolute;
+    overflow: hidden;
+    width: 90%;
+    top: 0;
+    left: 0;
+}
